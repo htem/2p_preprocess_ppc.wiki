@@ -20,4 +20,14 @@ original files from Laura are at
 2. Load suite2p data from `master/scanimage` 
 3. Perform deconvolution and export to `master/code_workspace/deconvData`   
 4. `master/code_workspace` has been saved to ext HD, so I've generally loaded it here (on my laptop) for subsequent steps
-4. Calculate SNR metrics
+5. Calculate SNR metrics
+6. **parseVirmenTrials** calculates trialAlignedData (Ca data, RL select idx (from Harvey 2012), pairwise correlations, etc)
+7. Everything below that is not used
+
+
+## Description of `selectivity_measures_220221.m`
+### Prereqs
+https://github.com/nmtimme/Neuroscience-Information-Theory-Toolbox
+### Inputs
+Code workspace master path `/n/groups/htem/temcagt/datasets/ppc/2P_data/` or `/Volumes/Aaron's 5TB HD/ppc/2P_data/`
+1. Calculates mutual information based 
