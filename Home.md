@@ -20,3 +20,4 @@ original files from Laura are at
 2. Load suite2p data from `master/scanimage` 
 3. Perform deconvolution and export to 'master/code_workspace/deconvData` 
 Note: `master/code_workspace` has been saved to ext HD, so I've generally loaded it here (on my laptop) for subsequent steps
+4. Calculate SNR metrics
