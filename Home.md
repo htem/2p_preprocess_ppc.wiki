@@ -26,9 +26,12 @@ original files from Laura are at
 
 
 ## Description of `selectivity_measures_220221.m`
+Calculates mutual information based on different definitions of trial type (cue, turn, correct only, etc).  
+Dev'd for testing purposes, paper just uses cue
 ### Prereqs
 https://github.com/nmtimme/Neuroscience-Information-Theory-Toolbox
 ### Inputs
 Code workspace master path `/n/groups/htem/temcagt/datasets/ppc/2P_data/` or `/Volumes/Aaron's 5TB HD/ppc/2P_data/`
-### Output path is currently master path `2P_data`, but currently outputting to `/Users/akuan/Dropbox (HMS)/htem_team/projects/PPC_project/2P_data` from laptop
+### Output 
+Path is currently master path `2P_data`, but currently outputting to `/Users/akuan/Dropbox (HMS)/htem_team/projects/PPC_project/2P_data` from laptop
 1. Calculates mutual information based 
