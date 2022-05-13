@@ -24,6 +24,14 @@ original files from Laura are at
 6. **parseVirmenTrials** calculates trialAlignedData (Ca data, RL select idx (from Harvey 2012), pairwise correlations, etc)
 7. Everything below that is not used
 
+## Description of `selectivity_measures_220630.m`
+Calculates select index based on (1) RL (Harvey 2012) (2) ROC (Najafi 2020), and (3) Mutual Information (used in paper)
+### Prereqs
+https://github.com/nmtimme/Neuroscience-Information-Theory-Toolbox
+### Inputs
+Code workspace master path `/n/groups/htem/temcagt/datasets/ppc/2P_data/` or `/Volumes/Aaron's 5TB HD/ppc/2P_data/`
+### Outputs to 
+`master/code_workspace/LD187/selectMetrics`
 
 ## Description of `selectivity_measures_220221.m`
 Calculates mutual information based on different definitions of trial type (cue, turn, correct only, etc).  
@@ -34,4 +42,3 @@ https://github.com/nmtimme/Neuroscience-Information-Theory-Toolbox
 Code workspace master path `/n/groups/htem/temcagt/datasets/ppc/2P_data/` or `/Volumes/Aaron's 5TB HD/ppc/2P_data/`
 ### Output 
 Path is currently master path `2P_data`, but currently outputting to `/Users/akuan/Dropbox (HMS)/htem_team/projects/PPC_project/2P_data` from laptop
-1. Calculates mutual information based 
