@@ -18,6 +18,6 @@ original files from Laura are at
 
 1. **lineUpSession** synchronizes behavioral data (from virmen) to synchronization signal (pclamp) and saves output to `master/code_workspace/LD187/virmen/`
 2. Load suite2p data from `master/scanimage` 
-3. Perform deconvolution and export to 'master/code_workspace/deconvData` 
+3. Perform deconvolution and export to `master/code_workspace/deconvData` 
 Note: `master/code_workspace` has been saved to ext HD, so I've generally loaded it here (on my laptop) for subsequent steps
 4. Calculate SNR metrics
