@@ -30,5 +30,5 @@ original files from Laura are at
 https://github.com/nmtimme/Neuroscience-Information-Theory-Toolbox
 ### Inputs
 Code workspace master path `/n/groups/htem/temcagt/datasets/ppc/2P_data/` or `/Volumes/Aaron's 5TB HD/ppc/2P_data/`
-### Output path is currently `/Users/akuan/Dropbox (HMS)/htem_team/projects/PPC_project/2P_data`
+### Output path is currently master path `2P_data`, but currently outputting to `/Users/akuan/Dropbox (HMS)/htem_team/projects/PPC_project/2P_data` from laptop
 1. Calculates mutual information based 
